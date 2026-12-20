@@ -2,7 +2,7 @@
 
 import os
 
-ENTRY = "2 AM. I keep your leftovers, your 1 AM secrets, and one yogurt from March I'm now raising as my own."
+ENTRY = "It's 2 AM. I keep your leftovers, your secrets, and a yogurt from March that I'm now legally raising as my own child."
 
 assert 1 <= len(ENTRY) <= 139, len(ENTRY)
 
